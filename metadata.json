@@ -1,0 +1,6 @@
+{
+  "name": "Casa Bella",
+  "description": "A luxury, bilingual (French & Arabic) restaurant website for Casa Bella with dual themes (Dark/Light), smooth animations, a beautiful digital menu, an interactive cart, reservations, and contact integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
